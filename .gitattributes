@@ -1,0 +1,44 @@
+# Handle line endings for cross-platform compatibility
+* text=auto
+
+# PHP files
+*.php text eol=lf
+
+# JavaScript files
+*.js text eol=lf
+*.vue text eol=lf
+*.jsx text eol=lf
+
+# HTML, CSS, JSON, XML
+*.html text eol=lf
+*.css text eol=lf
+*.scss text eol=lf
+*.json text eol=lf
+*.xml text eol=lf
+
+# Configuration files
+*.yml text eol=lf
+*.yaml text eol=lf
+*.env text eol=lf
+*.ini text eol=lf
+
+# Ignore minified JS and CSS from diffs
+*.min.js binary
+*.min.css binary
+
+# Images
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.svg binary
+
+# Ignore Composer and NPM lock files from diffing (if unnecessary to track diffs)
+composer.lock -diff
+package-lock.json -diff
+yarn.lock -diff
+
+# Set the default language for the repository for GitHub linguist
+*.php linguist-language=PHP
+*.js linguist-language=JavaScript
+*.vue linguist-language=Vue
